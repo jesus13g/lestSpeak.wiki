@@ -33,7 +33,7 @@ Esta función permite activar el micrófono cuando el usuario esté en llamada o
 Condiciones:
 * El usuario tenga creada una cuenta e iniciar sesión correctamente.
 * El usuario se encuentre en una llamada o videollamada.
-* La aplicación detecte un dispositivo de entrada de audio.
+* La __[web][microfono]__detecte un dispositivo de entrada de audio.
 
 Estimación: 1 día.
 
