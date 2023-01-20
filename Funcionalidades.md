@@ -1,6 +1,6 @@
 # Gestión de usuarios
 ## Registro
-Introduciendo un correo electronico, un nombre de usuario y una contraseña se generará un nuevo usuario en la base de datos
+Introduciendo un correo electrónico, un nombre de usuario y una contraseña se generará un nuevo usuario en la base de datos
 
 Condiciones:
 * Un email existente
@@ -30,6 +30,15 @@ Estimacion: 1 días
 # Funciones de la aplicación
 ## Voz y vídeo
 Esta función nos permite realizar una llamada al usuario que queramos o incluso realizar videollamada. También se podrá realizar llamadas y videollamadas en los grupos de amigos que tenga el usuario.
+Además esta función es compatible con la funcionalidad de compartir pantalla. 
+
+Condiciones:
+* El usuario tenga creada una cuenta y a ver iniciado sesión correctamente.
+* El usuario tenga amigos agregados.
+* El usuario disponga de los elementos necesarios para poner realizar una llamada o videollamada: dispositivo con entrada de voz y salida de audio o en 
+  el caso de videollamada contar también con una cámara.
+
+Estimación: 5 días
 
 # Soporte
 
