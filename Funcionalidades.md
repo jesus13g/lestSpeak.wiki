@@ -89,11 +89,17 @@ Tambien se podran poner en contacto con nuestros personal cualificado tanto por 
 ## Privacidad
 [Web de politicas de privacidad][privacidad]
 
-# Pagos
+# Pagos 💳
+Se podran realizar los pagos en la aplicación mediante tres formas:
 ## Tarjeta de crédito
+Se podran realizar pagos a traves de tarjeta de credito de forma segura con tu banco.
 ## PayPal
+Otro medio de pago sera mediante [__Paypal__][paypal].
 ## Paysafecard
+Permite realizar pagos con una tarjeta de prepago [__playsafecard__][tarjeta].
 
 [privacidad]: http://LestSpeak.net/PoliticasPrivacidad/
 [tema]: http://LestSpeak.net/Temas/
 [preguntas]: http://LestSpeak.net/PreguntasFrecuentes/
+[tarjeta]: https://www.paysafecard.com/es/
+[paypal]: https://www.paypal.com/es/home
