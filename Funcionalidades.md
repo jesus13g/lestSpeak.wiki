@@ -69,6 +69,7 @@ Estimación: 2 días.
 Se tendra soperte para Español e Ingles. Podremos acceder a esta opcion desde los ajustes de nuestro usuario ⚙️
 
 ## Lista de amigos
+Podras tener a tus amigos o cercanos y ver cuando estas conectados a __LeastSpeak__.
 
 ## Ayuda al usuario
 El usuario tendra soporte de ayudas en caso de dudas o problemas con el funcionamiento de __LestSpeak__.
