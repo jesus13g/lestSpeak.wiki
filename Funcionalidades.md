@@ -52,7 +52,7 @@ Condiciones:
 
 Estimación: 2 días.
 
-##Cambiar idioma
+## Cambiar idioma
 
 ## Ayuda al usuario
 
