@@ -82,3 +82,7 @@ Estimación: 2 días.
 ## Tarjeta de crédito
 ## PayPal
 ## Paysafecard
+
+[privacidad]: http://LestSpeak.net/PoliticasPrivacidad/
+[tema]: http://LestSpeak.net/Temas/
+[preguntas]: http://LestSpeak.net/PreguntasFrecuentes/
