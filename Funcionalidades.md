@@ -28,5 +28,9 @@ Condiciones:
 Estimacion: 1 días
 
 # Funciones de la aplicación
+## Voz y vídeo
+Esta función nos permite realizar una llamada al usuario que queramos o incluso realizar videollamada. También se podrá realizar llamadas y videollamadas en los grupos de amigos que tenga el usuario.
+
 # Soporte
+
 # Pagos
