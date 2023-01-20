@@ -30,6 +30,7 @@ Estimacion: 1 días
 ## Activar micrófono 🎤
 Durante las llamadas se tendra la opción de activar o desasctivar el microfono, esta funcionalidad se implementa con la interfaz de la llamada y podremos crear teclas rápidas que nos faciliten el trabajo.
 ## Conectarse a canal
+Los canales de las llamadas en nuestra aplicación se mostraran cuando esten activos, de tal forma que al usuario se le permite ver que otros usuarios esten en la llamada antes de entrar a ella, entre otros datos como el tiempo de la llamada.
 ## Gestión de dispositivos
 
 # Funciones de la aplicación
