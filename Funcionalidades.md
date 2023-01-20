@@ -45,16 +45,28 @@ Condiciones:
 Estimación: 5 días
 ## Amigos
 Los usuarios podran añadir a una lista a sus amigos, para ello deberan enviar una solicitud que debera ser aceptada por ellos. 
+Condiciones:
+* El usuario envia solicitud de amistad correctamente
+* El usuario recibe la solicitud correctamente
+
+Estimacion: 3 días
 ## Grupos
 A los usuarios se les permite crear grupos e invitar a sus amigos a el, donde podran chatear o realizar una llamada de grupo.
+Condiciones:
+* El usuario debe señalar los amigos a los que meter al grupo
+* El usuario debe tener el nombre de los grupos pensados
 
+Estimacion: 3 días
 ## Texto e imágenes
 Dentro de un chat individual o de grupo, además de enviar texto, se podran compartir imagenes, videos o otros tipos de archivos.
 ## Notificación
 A cada usuario le podran llegar notficaciones de la app, que seran mesajes sencillos o avisos sobre mensajes recibidos o llamadas entrantes que podamos recibir.
 ## Llamadas grupales
 Como ya hemos mencionado se podran crear llamdas grupales, partiendo de una llamada indivdual se podran añadir nuevos participantes a la llamada.
+Condiciones:
+* Conocer el nombre de usuario de la otra persona
 
+Estimacion: 4 días
 # Soporte
 ## Tema
 El usuario podrá cambiar el tema de colores de la aplicación a la forma que desee, contando con las opciones siguientes:
