@@ -90,7 +90,7 @@ Tambien se podran poner en contacto con nuestros personal cualificado tanto por 
 [Web de politicas de privacidad][privacidad]
 
 # Pagos 💳
-Se podran realizar los pagos en la aplicación mediante tres formas:
+Se podran realizar los pagos en tu cuenta mediante tres formas:
 ## Tarjeta de crédito
 Se podran realizar pagos a traves de tarjeta de credito de forma segura con tu banco.
 ## PayPal
