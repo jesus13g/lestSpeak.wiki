@@ -33,7 +33,7 @@ Esta función nos permite realizar una llamada al usuario que queramos o incluso
 Además esta función es compatible con la funcionalidad de compartir pantalla. 
 
 Condiciones:
-* El usuario tenga creada una cuenta y a ver iniciado sesión correctamente.
+* El usuario tenga creada una cuenta e iniciar sesión correctamente.
 * El usuario tenga amigos agregados.
 * El usuario disponga de los elementos necesarios para poner realizar una llamada o videollamada: dispositivo con entrada de voz y salida de audio o en 
   el caso de videollamada contar también con una cámara.
@@ -41,5 +41,19 @@ Condiciones:
 Estimación: 5 días
 
 # Soporte
+## Tema
+El usuario podrá cambiar el tema de colores de la aplicación a la forma que desee, contando con las opciones siguientes:
+* Modo default.
+* Modo oscuro.
+* Modo para daltónicos.
+
+Condiciones:
+* El usuario tenga creada una cuenta e iniciar sesión correctamente.
+
+Estimación: 2 días.
+
+##Cambiar idioma
+
+## Ayuda al usuario
 
 # Pagos
