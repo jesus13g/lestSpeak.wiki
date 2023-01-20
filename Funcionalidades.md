@@ -27,6 +27,10 @@ Condiciones:
 
 Estimacion: 1 días
 
+## Activar micrófono
+## Conectarse a canal
+## Gestión de dispositivos
+
 # Funciones de la aplicación
 ## Voz y vídeo
 Esta función nos permite realizar una llamada al usuario que queramos o incluso realizar videollamada. También se podrá realizar llamadas y videollamadas en los grupos de amigos que tenga el usuario.
@@ -39,6 +43,12 @@ Condiciones:
   el caso de videollamada contar también con una cámara.
 
 Estimación: 5 días
+
+## Grupos
+## Amigos
+## Texto e imágenes
+## Notificación
+## Llamadas grupales
 
 # Soporte
 ## Tema
@@ -53,7 +63,11 @@ Condiciones:
 Estimación: 2 días.
 
 ## Cambiar idioma
-
+## Lista de amigos
 ## Ayuda al usuario
+## Privacidad
 
 # Pagos
+## Tarjeta de crédito
+## PayPal
+## Paysafecard
