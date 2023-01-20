@@ -59,7 +59,7 @@ Estimación: 5 días
 * El usuario tendra soporte de ayudas en caso de dudas o problemas con el funcionamiento de __LestSpeak__.
 Se dara soporte a preguntas frecuentes sobre el funcionamiento de la aplicación en esta [web][preguntas].
 Tambien se podran poner en contacto con nuestros personal cualificado tanto por llamada o por correo electronico.
- 999 88 77 66 📞  lestspeaksoporte@gmail.com 📧 
+         | 999 88 77 66 📞 | lestspeaksoporte@gmail.com 📧 |
 * [Web de politicas de privacidad][privacidad]
 
 ## Tema
