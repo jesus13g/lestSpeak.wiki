@@ -26,3 +26,7 @@ Condiciones:
 * El usuario cada vez que cierre la aplicación se cierre sesión.
 
 Estimacion: 1 días
+
+# Funciones de la aplicación
+# Soporte
+# Pagos
