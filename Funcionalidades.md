@@ -27,7 +27,8 @@ Condiciones:
 
 Estimacion: 1 días
 
-## Activar micrófono
+## Activar micrófono 🎤
+Durante las llamadas se tendra la opción de activar o desasctivar el microfono, esta funcionalidad se implementa con la interfaz de la llamada y podremos crear teclas rápidas que nos faciliten el trabajo.
 ## Conectarse a canal
 ## Gestión de dispositivos
 
@@ -59,7 +60,7 @@ Condiciones:
 Estimacion: 3 días
 ## Texto e imágenes
 Dentro de un chat individual o de grupo, además de enviar texto, se podran compartir imagenes, videos o otros tipos de archivos.
-## Notificación
+## Notificación 🔔
 A cada usuario le podran llegar notficaciones de la app, que seran mesajes sencillos o avisos sobre mensajes recibidos o llamadas entrantes que podamos recibir.
 ## Llamadas grupales
 Como ya hemos mencionado se podran crear llamdas grupales, partiendo de una llamada indivdual se podran añadir nuevos participantes a la llamada.
