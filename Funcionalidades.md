@@ -28,15 +28,6 @@ Condiciones:
 Estimacion: 1 días
 
 ## Activar micrófono
-Esta función permite activar el micrófono cuando el usuario esté en llamada o en una videollamada.
-
-Condiciones:
-* El usuario tenga creada una cuenta e iniciar sesión correctamente.
-* El usuario se encuentre en una llamada o videollamada.
-* La [web](http://lestspeak.net/) detecte un dispositivo de entrada de audio.
-
-Estimación: 1 día.
-
 ## Conectarse a canal
 ## Gestión de dispositivos
 
@@ -52,16 +43,19 @@ Condiciones:
   el caso de videollamada contar también con una cámara.
 
 Estimación: 5 días
-
-## Grupos
 ## Amigos
+Los usuarios podran añadir a una lista a sus amigos, para ello deberan enviar una solicitud que debera ser aceptada por ellos. 
+## Grupos
+A los usuarios se les permite crear grupos e invitar a sus amigos a el, donde podran chatear o realizar una llamada de grupo.
+
 ## Texto e imágenes
+Dentro de un chat individual o de grupo, además de enviar texto, se podran compartir imagenes, videos o otros tipos de archivos.
 ## Notificación
+A cada usuario le podran llegar notficaciones de la app, que seran mesajes sencillos o avisos sobre mensajes recibidos o llamadas entrantes que podamos recibir.
 ## Llamadas grupales
+Como ya hemos mencionado se podran crear llamdas grupales, partiendo de una llamada indivdual se podran añadir nuevos participantes a la llamada.
 
 # Soporte
-
-
 ## Tema
 El usuario podrá cambiar el tema de colores de la aplicación a la forma que desee, contando con las opciones siguientes:
 * Modo default.
@@ -78,8 +72,7 @@ Estimación: 2 días.
 Se tendra soperte para Español e Ingles. Podremos acceder a esta opcion desde los ajustes de nuestro usuario ⚙️
 
 ## Lista de amigos
-Podras tener a tus amigos o cercanos y ver cuando estas conectados a __LeastSpeak__.
-
+Podras tener a tus amigos o cercanos y ver cuando estas conectados a __LeastSpeak__
 ## Ayuda al usuario
 El usuario tendra soporte de ayudas en caso de dudas o problemas con el funcionamiento de __LestSpeak__.
 Se dara soporte a preguntas frecuentes sobre el funcionamiento de la aplicación en esta [web][preguntas].
@@ -89,7 +82,7 @@ Tambien se podran poner en contacto con nuestros personal cualificado tanto por 
 [Web de politicas de privacidad][privacidad]
 
 # Pagos 💳
-Se podran realizar los pagos en tu cuenta mediante tres formas:
+Se podran realizar los pagos en la aplicación mediante tres formas:
 ## Tarjeta de crédito
 Se podran realizar pagos a traves de tarjeta de credito de forma segura con tu banco.
 ## PayPal
