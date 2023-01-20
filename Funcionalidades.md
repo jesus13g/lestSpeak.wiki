@@ -51,6 +51,17 @@ Estimación: 5 días
 ## Llamadas grupales
 
 # Soporte
+
+* Tendremos una __[web][tema]__ que permita ver y cambiar tus temas con tu cuenta.
+
+* Se tendra soperte para Español e Ingles. Podremos acceder a esta opcion desde los ajustes de nuestro usuario ⚙️
+
+* El usuario tendra soporte de ayudas en caso de dudas o problemas con el funcionamiento de __LestSpeak__.
+Se dara soporte a preguntas frecuentes sobre el funcionamiento de la aplicación en esta [web][preguntas].
+Tambien se podran poner en contacto con nuestros personal cualificado tanto por llamada o por correo electronico.
+| 999 88 77 66 📞 | lestspeaksoporte@gmail.com 📧 |
+* [Web de politicas de privacidad][privacidad]
+
 ## Tema
 El usuario podrá cambiar el tema de colores de la aplicación a la forma que desee, contando con las opciones siguientes:
 * Modo default.
