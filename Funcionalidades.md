@@ -28,10 +28,16 @@ Condiciones:
 Estimacion: 1 días
 
 ## Activar micrófono 🎤
-Durante las llamadas se tendra la opción de activar o desasctivar el microfono, esta funcionalidad se implementa con la interfaz de la llamada y podremos crear teclas rápidas que nos faciliten el trabajo.
+Durante las llamadas se tendrá la opción de activar o desactivar el micrófono, esta funcionalidad se implementa con la interfaz de la llamada y podremos crear teclas rápidas que nos faciliten el trabajo.
+
+Condiciones:
+* El usuario tenga creada una cuenta e iniciar sesión correctamente.
+* El usuario tenga amigos agregados.
+* El usuario disponga de los elementos necesarios para poner realizar una llamada o videollamada: dispositivo con entrada de voz y salida de audio o en 
+  el caso de videollamada contar también con una cámara.
 
 ## Conectarse a canal
-Los canales de las llamadas en nuestra aplicación se mostraran cuando esten activos, de tal forma que al usuario se le permite ver que otros usuarios esten en la llamada antes de entrar a ella, entre otros datos como el tiempo de la llamada.
+Los canales de las llamadas en nuestra aplicación se mostraran cuando estén activos, de tal forma que al usuario se le permite ver que otros usuarios estén en la llamada antes de entrar a ella, entre otros datos como el tiempo de la llamada.
 
 ## Gestión de dispositivos 🎧
 Se podran conectar todo tipo de dispositivos para que sean usados por LestSpeak. Incluso se podra ajustar que dispositivos se desea usar como entrada/salida de audio en caso de que tengamos conectados varios. En caso de que dispongamos de un dispositivo de grabación se podra también añadir para que esta sea usada en las videollamadas.
