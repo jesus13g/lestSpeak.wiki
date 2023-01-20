@@ -33,7 +33,9 @@ Durante las llamadas se tendra la opción de activar o desasctivar el microfono,
 Los canales de las llamadas en nuestra aplicación se mostraran cuando esten activos, de tal forma que al usuario se le permite ver que otros usuarios esten en la llamada antes de entrar a ella, entre otros datos como el tiempo de la llamada.
 ## Gestión de dispositivos 🎧
 Se podran conectar todo tipo de dispositivos para que sean usados por LestSpeak. Incluso se podra ajustar que dispositivos se desea usar como entrada/salida de audio en caso de que tengamos conectados varios. En caso de que dispongamos de un dispositivo de grabación se podra también añadir para que esta sea usada en las videollamadas.
+
 # Funciones de la aplicación
+LestSpeak proporciona las funcionalidades básicas para una aplicación de comunicación pero se centra en los detalles que permiten diferenciar las funcionalidades de LestSpeak de otras aplicaciones de comunicación. A continuación se explican: 
 ## Voz y vídeo
 Esta función nos permite realizar una llamada al usuario que queramos o incluso realizar videollamada. También se podrá realizar llamadas y videollamadas en los grupos de amigos que tenga el usuario.
 Además esta función es compatible con la funcionalidad de compartir pantalla. 
